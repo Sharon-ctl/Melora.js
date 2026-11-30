@@ -24,11 +24,11 @@
   },
   "dependencies": {
     "discord.js": "^14.28.1",
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "shoukaku": "^4.1.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "ts-morph": "^28.0.0",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2"
